@@ -1,3 +1,15 @@
+# --- Project specific ---------------------------------------------------
+# Ultralytics output (training runs, validation plots)
+runs/
+# Label caches, regenerated automatically by Ultralytics
+*.cache
+# Editor / OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# --- Python (GitHub template) -------------------------------------------
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

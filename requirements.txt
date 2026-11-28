@@ -1,2 +1,5 @@
-ultralytics
+# YOLO26 models need Ultralytics 8.4 or newer (also pulls in OpenCV, PyYAML and PyTorch)
+ultralytics>=8.4.0
+
+# Only needed for annotating new images
 labelme

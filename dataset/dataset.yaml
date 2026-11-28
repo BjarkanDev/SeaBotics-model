@@ -1,4 +1,6 @@
-path: ./dataset
+# Ultralytics dataset config for the SeaBotics buoy detector.
+# No `path:` key on purpose: Ultralytics then resolves the split folders
+# relative to this file, so training works from any working directory.
 
 train: images/train
 val: images/val
